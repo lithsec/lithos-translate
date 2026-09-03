@@ -11,9 +11,9 @@ This repository holds only the **installers**. Each release on the
 | Platform | File | Notes |
 |---|---|---|
 | macOS (Apple silicon) | `lithos-translate-<version>-mac-arm64.dmg` | Signed and notarized — open the dmg, drag to Applications |
-| Windows 10/11 | `lithos-translate-<version>-setup.exe` | Not yet code-signed: SmartScreen shows *"Windows protected your PC"* the first time — click **More info → Run anyway** |
-| Linux | `.AppImage` / `.tar.gz` | `chmod +x` the AppImage and run it |
-| Headless / Docker | `ghcr.io/lithsec/live-translation` | Server-only build for a Pi or a VM |
+| Windows 10/11 | `lithos-translate-<version>-win-x64.exe` | Not yet code-signed: SmartScreen shows *"Windows protected your PC"* the first time — click **More info → Run anyway** |
+| Linux (x64, arm64) | `lithos-translate-<version>-linux-*.AppImage` / `.tar.gz` | `chmod +x` the AppImage and run it |
+| Headless / Docker | `ghcr.io/lithsec/lithos-translate` | Server-only build for a Pi or a VM |
 
 The app updates itself from this repository once installed.
 
