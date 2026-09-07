@@ -5,7 +5,12 @@ into several languages at once, puts the running text on a projector, and stream
 translated audio to phones over the building's WiFi. It runs on your own computer —
 nothing leaves the room except the audio sent to the translation provider you choose.
 
-This repository holds only the **installers**. Each release on the
+**Private beta.** The installers are going to a small number of congregations before the
+public release. To be one of them, email **support@lithos.community** with your congregation
+and the languages you need — the installers come by reply, and a person to write to through
+your first Sunday.
+
+This repository holds only the **installers**. Once public, each release on the
 [Releases page](../../releases/latest) ships:
 
 | Platform | File | Notes |
