@@ -5,34 +5,31 @@ into several languages at once, puts the running text on a projector, and stream
 translated audio to phones over the building's WiFi. It runs on your own computer —
 nothing leaves the room except the audio sent to the translation provider you choose.
 
-**Private beta.** The installers are going to a small number of congregations before the
-public release. To be one of them, email **support@lithos.community** with your congregation
-and the languages you need — the installers come by reply, and a person to write to through
-your first Sunday.
+Most churches don't need to install anything. **Lithos runs the server**, and you open your
+rooms in a browser: [account.lithos.community](https://account.lithos.community/).
 
-This repository holds only the **installers**. Once public, each release on the
-[Releases page](../../releases/latest) ships:
+## Running it on your own computer
 
-| Platform | File | Notes |
-|---|---|---|
-| macOS (Apple silicon) | `lithos-translate-<version>-mac-arm64.dmg` | Signed and notarized — open the dmg, drag to Applications |
-| Windows 10/11 | `lithos-translate-<version>-win-x64.exe` | Not yet code-signed: SmartScreen shows *"Windows protected your PC"* the first time — click **More info → Run anyway** |
-| Linux (x64, arm64) | `lithos-translate-<version>-linux-*.AppImage` / `.tar.gz` | `chmod +x` the AppImage and run it |
-| Headless / Docker | `ghcr.io/lithsec/lithos-translate` | Server-only build for a Pi or a VM |
+Sign in to your Lithos account and open
+[Downloads](https://account.lithos.community/#/downloads). There are installers for:
 
-The app updates itself from this repository once installed.
+| Platform | Notes |
+|---|---|
+| macOS (Apple chip) | Signed and notarized by Apple |
+| Windows 10/11 | Signed by Vortas LLC |
+| Linux (x64, arm64) | AppImage or `.tar.gz` |
+| Raspberry Pi and Linux servers | Server package, no screen needed |
 
-## Getting started
+Connect the app with a Lithos key from your account, or with your own provider accounts.
+The app checks for updates by itself.
 
-Setup guides, cost estimates, group classes, private groups and troubleshooting live at
-**[translate.lithos.community/support](https://translate.lithos.community/support/)**.
-You will need an API key from OpenAI or Google — the app bills nothing itself; the
-provider bills per minute of translation (see the
-[costs guide](https://translate.lithos.community/support/costs.html)).
+- [Setup guides](https://translate.lithos.community/support/)
+- [What it costs](https://translate.lithos.community/support/costs.html)
+- [Check a download](https://translate.lithos.community/support/verify.html)
 
 ## Support
 
-Open an [issue](../../issues) here for installation problems, bugs, or questions.
+Write to **support@lithos.community**, or open an [issue](../../issues) here.
 
 ## License
 
